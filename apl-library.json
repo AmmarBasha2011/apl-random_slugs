@@ -1,0 +1,20 @@
+{
+  "name": "random_slugs",
+  "package": "random-slugs",
+  "version": "1.0.0",
+  "title": "مكتبة random_slugs — مكتبة random_slugs للغة APL للغة APL",
+  "description": "مكتبة random_slugs للغة APL. كلمات عربية للغة APL تلف حزمة random_slugs.",
+  "entry": "random_slugs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "random-slugs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "random_slugs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-random_slugs"
+}
